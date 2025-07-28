@@ -61,7 +61,7 @@ public class AiAgentMCPESTest {
 
         OpenAiApi openAiApi = OpenAiApi.builder()
                 .baseUrl("https://apis.itedus.cn")
-                .apiKey("sk-iL1clxGn4nsegwFS8822Ba0eB5D1461eA0845360Eb9fFfFc")
+                .apiKey("sk-iL1clxGn4nsegwFS8822Ba0eB5D1461****可以联系小傅哥申请")
                 .completionsPath("v1/chat/completions")
                 .embeddingsPath("v1/embeddings")
                 .build();
